@@ -16,6 +16,14 @@ Windows may warn that the program is unknown, because this is a home-made game w
 
 ## What it needs
 
-A graphics card that can run Unreal Engine 5, 16 GB of memory and about 8 GB of disk. It was made on an RTX 3080. On anything smaller, press Esc and choose Low graphics.
+| | Minimum | Recommended |
+|---|---|---|
+| Graphics card | GTX 1650 (4 GB) or similar | RTX 3060 or RX 6700 XT, 8 GB or more |
+| Processor | 6 cores, like an i7-9750H | a recent 6-core desktop chip |
+| Memory | 16 GB | 16 GB |
+| Disk | 9 GB free, SSD | 9 GB free, SSD |
+| System | 64-bit Windows 10 or 11, or Ubuntu 22.04 or newer | the same |
+
+The minimum was measured on a real GTX 1650 laptop: about 21 to 35 frames a second on Low at 1080p. The recommended column is an estimate. The game picks its own graphics level; press Esc to change it. A lighter level for weaker computers is planned.
 
 A made-up story. At a real railroad crossing, stop for the gates every time.
